@@ -1,0 +1,8 @@
+# No external dependencies required - uses only Python standard library
+# This file is included for compatibility with tools that expect it
+
+# For development (optional)
+# pytest>=7.0.0
+# black>=22.0.0
+# flake8>=5.0.0
+# mypy>=1.0.0 
